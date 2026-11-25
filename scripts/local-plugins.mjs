@@ -159,7 +159,7 @@ export async function findLocalProjects(siteRoot,config,tracked=[]){
       if(!/^evfx/i.test(entry.name)){
         const exact=tracked.some(previous=>previous.base===root.id&&previous.project===entry.name);
         if(!exact){
-          if(!entry.isDirectory()||entry.isSymbolicLink())continue;
+          if(!entry.isDirectory()&&!entry.isSymbolicLink())continue;
           const identity=await readProjectIdentity(project);
           if(!identity||!tracked.some(previous=>previous.identity===identity&&!/^evfx/i.test(basename(previous.project))))continue;
         }
@@ -167,7 +167,10 @@ export async function findLocalProjects(siteRoot,config,tracked=[]){
       // Offloaded projects can retain their established path as a Windows
       // junction. Follow only explicitly tracked projects, never arbitrary links.
       if(entry.isSymbolicLink()){
-        if(!tracked.some(previous=>previous.base===root.id&&previous.project===entry.name)||!(await fileStat(project))?.isDirectory())continue;
+        // A tracked project moved between roots keeps its junction when the identity file and folder name still match.
+        const linked=await readProjectIdentity(project);
+        const followed=tracked.some(previous=>previous.base===root.id&&previous.project===entry.name)||(linked&&tracked.some(previous=>previous.identity===linked&&basename(previous.project)===entry.name));
+        if(!followed||!(await fileStat(project))?.isDirectory())continue;
       }else if(!entry.isDirectory())continue;
       // A private project must never enter the public release publisher.
       if((await fileStat(join(project,'.evfx-private')))?.isFile())continue;
