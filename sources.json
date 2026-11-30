@@ -93,7 +93,7 @@
     }
   },
   "omnicast": {
-    "base": "dev",
+    "base": "collection",
     "project": "Omnicast",
     "version": "0.17.29",
     "artifacts": [
@@ -124,16 +124,16 @@
   },
   "shot-qc": {
     "base": "collection",
-    "project": "EVFX-AE-Collection/plugins/EVFXShotQC",
+    "project": "EVFXShotQC",
     "version": "0.4.0-dev1",
     "files": [
-      "EVFX-AE-Collection/plugins/EVFXShotQC/build/dist/EVFXShotQC.aex"
+      "EVFXShotQC/build/dist/EVFXShotQC.aex"
     ],
     "build": 1,
     "aeVersion": 131073
   },
   "choke-it": {
-    "base": "dev",
+    "base": "collection",
     "project": "EVFX Choke It",
     "version": "1.2.0",
     "artifacts": [
@@ -249,5 +249,15 @@
     ],
     "build": 1,
     "aeVersion": 1084929
+  },
+  "real-bloom": {
+    "base": "collection",
+    "project": "EVFX RealBloom",
+    "version": "1.0.0",
+    "files": [
+      "EVFX RealBloom/build/dist/EVFX RealBloom.aex"
+    ],
+    "build": 1,
+    "aeVersion": 525825
   }
 }

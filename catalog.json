@@ -167,7 +167,7 @@
       },
       "localProject": {
         "identity": "40d424cd-b9e7-4c40-a30c-8f054d0fddc2",
-        "base": "dev",
+        "base": "collection",
         "project": "EVFX Choke It",
         "names": {
           "readme": "Choke It",
@@ -378,7 +378,7 @@
       "localProject": {
         "identity": "cda3c08c-96f8-42b0-ab72-19a63240d607",
         "base": "collection",
-        "project": "EVFX-AE-Collection/plugins/EVFXShotQC",
+        "project": "EVFXShotQC",
         "names": {
           "readme": "Shot QC (.aex)",
           "folder": "Shot QC"
@@ -429,7 +429,7 @@
       "readiness": {
         "state": "reviewed",
         "releaseTag": "sequencer-v0.12.3-9943638aae",
-        "reviewedAt": "2026-11-11",
+        "reviewedAt": "2026-11-30",
         "evidence": "EVFX Sequencer/evfx-release.json"
       },
       "localProject": {
@@ -465,7 +465,7 @@
       },
       "localProject": {
         "identity": "3a2f99e3-9f9f-407a-a2ff-1c1bda2f19f8",
-        "base": "dev",
+        "base": "collection",
         "project": "Omnicast",
         "names": {
           "product": "Omnicast",
@@ -585,6 +585,38 @@
         "names": {
           "readme": "Normalize Levels",
           "folder": "Normalize Levels"
+        }
+      }
+    },
+    {
+      "id": "real-bloom",
+      "name": "RealBloom",
+      "host": "After Effects",
+      "category": "ae",
+      "kind": "Plugin",
+      "art": "screen",
+      "description": "Effect ▸ EVFX ▸ EVFX RealBloom.",
+      "detail": "Effect ▸ EVFX ▸ EVFX RealBloom.",
+      "requirements": "Windows x64 · After Effects",
+      "install": "Extract the ZIP and follow the included installation instructions.",
+      "status": "preview",
+      "autoDiscovered": true,
+      "readiness": {
+        "state": "unverified",
+        "releaseTag": null,
+        "reviewedAt": "2026-11-30",
+        "evidence": "EVFX RealBloom: automatically discovered distribution",
+        "note": "Newly discovered build; runtime readiness has not been verified."
+      },
+      "projectAliases": [],
+      "aliases": [],
+      "localProject": {
+        "identity": "ffcaae43-1425-450d-be4c-305bc415fcbb",
+        "base": "collection",
+        "project": "EVFX RealBloom",
+        "names": {
+          "readme": "RealBloom",
+          "folder": "Real Bloom"
         }
       }
     }
