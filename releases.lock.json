@@ -941,31 +941,25 @@
     ]
   },
   "real-bloom": {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "build": 1,
-    "aeVersion": 558593,
+    "aeVersion": 591361,
     "binary": {
       "name": "EVFX RealBloom.aex",
-      "sha256": "a06651653070df3935b382aa2386ab91b9f85f53c22023a5eae51ac103d0dce2"
+      "sha256": "57d39347087b713f6e73881aed987fb2502d88cad2e942a3c2da9634e4a60389"
     },
-    "publishedAt": "2026-12-02T04:31:15Z",
-    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/real-bloom-v1.1.0-7bb0b6e0bd",
-    "tag": "real-bloom-v1.1.0-7bb0b6e0bd",
-    "prerelease": false,
-    "review": {
-      "state": "complete",
-      "runtimeVerified": true,
-      "sha256": "3e8c4b7ef7651f10dca12ed12579a061eb28576de8cd932afe9f982f83dd9379",
-      "evidence": "EVFX RealBloom/evfx-release.json"
-    },
+    "publishedAt": "2026-12-02T14:37:27Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/real-bloom-v1.2.0-ba5f2fb178",
+    "tag": "real-bloom-v1.2.0-ba5f2fb178",
+    "prerelease": true,
     "downloads": [
       {
-        "name": "EVFX-real-bloom-1.1.0.zip",
-        "url": "https://github.com/sbilogic/evfx/releases/download/real-bloom-v1.1.0-7bb0b6e0bd/EVFX-real-bloom-1.1.0.zip",
-        "bytes": 204244,
-        "sha256": "3e8c4b7ef7651f10dca12ed12579a061eb28576de8cd932afe9f982f83dd9379",
+        "name": "EVFX-real-bloom-1.2.0.zip",
+        "url": "https://github.com/sbilogic/evfx/releases/download/real-bloom-v1.2.0-ba5f2fb178/EVFX-real-bloom-1.2.0.zip",
+        "bytes": 207798,
+        "sha256": "8d309c44c023d4c57c53c7653bb5038c2e7a856fb67338af97f5217b6f4bdbb6",
         "primary": true,
-        "uploadedAt": "2026-12-02T04:31:14Z"
+        "uploadedAt": "2026-12-02T14:37:25Z"
       }
     ],
     "complete": {
@@ -998,6 +992,16 @@
       ]
     },
     "history": [
+      {
+        "version": "1.2.0",
+        "build": 1,
+        "tag": "real-bloom-v1.2.0-ba5f2fb178",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/real-bloom-v1.2.0-ba5f2fb178",
+        "publishedAt": "2026-12-02T14:37:25Z",
+        "uploaded": true,
+        "prerelease": true,
+        "notes": []
+      },
       {
         "version": "1.1.0",
         "build": 1,

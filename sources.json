@@ -253,12 +253,12 @@
   "real-bloom": {
     "base": "collection",
     "project": "EVFX RealBloom",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "files": [
       "EVFX RealBloom/build/dist/EVFX RealBloom.aex"
     ],
     "build": 1,
-    "aeVersion": 558593,
+    "aeVersion": 591361,
     "review": {
       "state": "complete",
       "runtimeVerified": true,
