@@ -603,7 +603,7 @@
       "autoDiscovered": true,
       "readiness": {
         "state": "reviewed",
-        "releaseTag": "real-bloom-v1.3.0-e2c5f4bb6d",
+        "releaseTag": "real-bloom-v1.4.0-58171ddd84",
         "reviewedAt": "2026-12-02",
         "evidence": "EVFX RealBloom/evfx-release.json"
       },
