@@ -595,15 +595,15 @@
       "category": "ae",
       "kind": "Plugin",
       "art": "screen",
-      "description": "Lens glare from a camera aperture's diffraction pattern: starbursts, coloured halos and glow from your highlights. Blades, dust, dispersion, custom aperture layers. GPU accelerated, 8/16/32-bit.",
-      "detail": "Lens glare from a camera aperture's diffraction pattern: starbursts, coloured halos and glow from your highlights. Blades, dust, dispersion, custom aperture layers. GPU accelerated, 8/16/32-bit.",
+      "description": "Lens glare from a camera aperture's diffraction pattern: starbursts, coloured halos and glow from highlights. 14 look presets, blades, dust, dispersion, custom apertures. GPU accelerated, 8/16/32-bit.",
+      "detail": "Lens glare from a camera aperture's diffraction pattern: starbursts, coloured halos and glow from highlights. 14 look presets, blades, dust, dispersion, custom apertures. GPU accelerated, 8/16/32-bit.",
       "requirements": "Windows x64 · After Effects",
       "install": "Extract the ZIP and follow the included installation instructions.",
       "status": "release",
       "autoDiscovered": true,
       "readiness": {
         "state": "reviewed",
-        "releaseTag": "real-bloom-v1.1.0-7bb0b6e0bd",
+        "releaseTag": "real-bloom-v1.2.0-5c117e5354",
         "reviewedAt": "2026-12-02",
         "evidence": "EVFX RealBloom/evfx-release.json"
       },
