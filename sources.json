@@ -258,6 +258,12 @@
       "EVFX RealBloom/build/dist/EVFX RealBloom.aex"
     ],
     "build": 1,
-    "aeVersion": 558593
+    "aeVersion": 558593,
+    "review": {
+      "state": "complete",
+      "runtimeVerified": true,
+      "sha256": "a06651653070df3935b382aa2386ab91b9f85f53c22023a5eae51ac103d0dce2",
+      "evidence": "EVFX RealBloom/evfx-release.json"
+    }
   }
 }

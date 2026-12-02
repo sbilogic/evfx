@@ -599,14 +599,13 @@
       "detail": "Lens glare from a camera aperture's diffraction pattern: starbursts, coloured halos and glow from your highlights. Blades, dust, dispersion, custom aperture layers. GPU accelerated, 8/16/32-bit.",
       "requirements": "Windows x64 · After Effects",
       "install": "Extract the ZIP and follow the included installation instructions.",
-      "status": "preview",
+      "status": "release",
       "autoDiscovered": true,
       "readiness": {
-        "state": "unverified",
-        "releaseTag": null,
-        "reviewedAt": "2026-11-30",
-        "evidence": "EVFX RealBloom: automatically discovered distribution",
-        "note": "Newly discovered build; runtime readiness has not been verified."
+        "state": "reviewed",
+        "releaseTag": "real-bloom-v1.1.0-7bb0b6e0bd",
+        "reviewedAt": "2026-12-02",
+        "evidence": "EVFX RealBloom/evfx-release.json"
       },
       "projectAliases": [],
       "aliases": [],
