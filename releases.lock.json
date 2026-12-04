@@ -941,31 +941,25 @@
     ]
   },
   "real-bloom": {
-    "version": "1.4.0",
+    "version": "1.5.0",
     "build": 1,
-    "aeVersion": 656897,
+    "aeVersion": 689665,
     "binary": {
       "name": "EVFX RealBloom.aex",
-      "sha256": "4e4a0377e8376513ec5316ee51282531937f3cf2585744b70bb1216bf82370d6"
+      "sha256": "0f310e272b87464997c46dcbbee6bbf16f860f13c79104073a674c6b1ac639a5"
     },
-    "publishedAt": "2026-12-02T22:53:11Z",
-    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/real-bloom-v1.4.0-58171ddd84",
-    "tag": "real-bloom-v1.4.0-58171ddd84",
-    "prerelease": false,
-    "review": {
-      "state": "complete",
-      "runtimeVerified": true,
-      "sha256": "e570108b9f3290ec46a27cbd05b54d50a702c46c2349ef863b5a94310da6cc29",
-      "evidence": "EVFX RealBloom/evfx-release.json"
-    },
+    "publishedAt": "2026-12-04T04:56:25Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/real-bloom-v1.5.0-0af486f25c",
+    "tag": "real-bloom-v1.5.0-0af486f25c",
+    "prerelease": true,
     "downloads": [
       {
-        "name": "EVFX-real-bloom-1.4.0.zip",
-        "url": "https://github.com/sbilogic/evfx/releases/download/real-bloom-v1.4.0-58171ddd84/EVFX-real-bloom-1.4.0.zip",
-        "bytes": 304393,
-        "sha256": "e570108b9f3290ec46a27cbd05b54d50a702c46c2349ef863b5a94310da6cc29",
+        "name": "EVFX-real-bloom-1.5.0.zip",
+        "url": "https://github.com/sbilogic/evfx/releases/download/real-bloom-v1.5.0-0af486f25c/EVFX-real-bloom-1.5.0.zip",
+        "bytes": 310550,
+        "sha256": "a5681b300bd230080828448b76d2794bdbf79502a7b123e67232a06668084f53",
         "primary": true,
-        "uploadedAt": "2026-12-02T22:53:10Z"
+        "uploadedAt": "2026-12-04T04:56:24Z"
       }
     ],
     "complete": {
@@ -999,6 +993,16 @@
     },
     "history": [
       {
+        "version": "1.5.0",
+        "build": 1,
+        "tag": "real-bloom-v1.5.0-0af486f25c",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/real-bloom-v1.5.0-0af486f25c",
+        "publishedAt": "2026-12-04T04:56:24Z",
+        "uploaded": true,
+        "prerelease": true,
+        "notes": []
+      },
+      {
         "version": "1.4.0",
         "build": 1,
         "tag": "real-bloom-v1.4.0-58171ddd84",
@@ -1014,16 +1018,6 @@
         "tag": "real-bloom-v1.3.0-e2c5f4bb6d",
         "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/real-bloom-v1.3.0-e2c5f4bb6d",
         "publishedAt": "2026-12-02T18:06:52Z",
-        "uploaded": true,
-        "prerelease": false,
-        "notes": []
-      },
-      {
-        "version": "1.2.0",
-        "build": 1,
-        "tag": "real-bloom-v1.2.0-5c117e5354",
-        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/real-bloom-v1.2.0-5c117e5354",
-        "publishedAt": "2026-12-02T14:39:56Z",
         "uploaded": true,
         "prerelease": false,
         "notes": []
