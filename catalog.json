@@ -603,8 +603,8 @@
       "autoDiscovered": true,
       "readiness": {
         "state": "reviewed",
-        "releaseTag": "real-bloom-v1.4.0-58171ddd84",
-        "reviewedAt": "2026-12-02",
+        "releaseTag": "real-bloom-v1.6.0-d0dd0fad2f",
+        "reviewedAt": "2026-12-04",
         "evidence": "EVFX RealBloom/evfx-release.json"
       },
       "projectAliases": [],
