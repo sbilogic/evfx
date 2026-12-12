@@ -721,30 +721,39 @@
     ]
   },
   "omnicast": {
-    "version": "0.18.0",
-    "publishedAt": "2026-12-12T17:20:45Z",
-    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/omnicast-v0.18.0-e5992e4ac7",
-    "tag": "omnicast-v0.18.0-e5992e4ac7",
+    "version": "0.18.1",
+    "publishedAt": "2026-12-12T17:40:17Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/omnicast-v0.18.1-189820462a",
+    "tag": "omnicast-v0.18.1-189820462a",
     "prerelease": true,
     "downloads": [
       {
-        "name": "Omnicast-Setup-0.18.0.exe",
-        "url": "https://github.com/sbilogic/evfx/releases/download/omnicast-v0.18.0-e5992e4ac7/Omnicast-Setup-0.18.0.exe",
-        "bytes": 120224256,
-        "sha256": "dee64d6c6870ca1feca0f61c58e8ea3f0052b0f03893a4f4371a2a0604f2f6b9",
+        "name": "Omnicast-Setup-0.18.1.exe",
+        "url": "https://github.com/sbilogic/evfx/releases/download/omnicast-v0.18.1-189820462a/Omnicast-Setup-0.18.1.exe",
+        "bytes": 120228352,
+        "sha256": "d3bc9df97bba4401d0d6f3f8faacb12a6cfd107f3dc63c4b270944eebd86d339",
         "primary": true,
-        "uploadedAt": "2026-12-12T17:20:30Z"
+        "uploadedAt": "2026-12-12T17:39:50Z"
       },
       {
-        "name": "Omnicast-Android-0.18.0.apk",
-        "url": "https://github.com/sbilogic/evfx/releases/download/omnicast-v0.18.0-e5992e4ac7/Omnicast-Android-0.18.0.apk",
+        "name": "Omnicast-Android-0.18.1.apk",
+        "url": "https://github.com/sbilogic/evfx/releases/download/omnicast-v0.18.1-189820462a/Omnicast-Android-0.18.1.apk",
         "bytes": 132483,
-        "sha256": "8a7c1d2a36e8815c3b066420a9413d9eaf5a829d38f4a42d741f3b6912ec067f",
+        "sha256": "2dd7f4623605a7deaccbf389e30336cfe2d0494a7a4af1b1839d1186429539a3",
         "primary": false,
-        "uploadedAt": "2026-12-12T17:20:44Z"
+        "uploadedAt": "2026-12-12T17:40:16Z"
       }
     ],
     "history": [
+      {
+        "version": "0.18.1",
+        "tag": "omnicast-v0.18.1-189820462a",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/omnicast-v0.18.1-189820462a",
+        "publishedAt": "2026-12-12T17:39:50Z",
+        "uploaded": true,
+        "prerelease": true,
+        "notes": []
+      },
       {
         "version": "0.18.0",
         "tag": "omnicast-v0.18.0-e5992e4ac7",
@@ -762,17 +771,6 @@
         "uploaded": true,
         "prerelease": true,
         "notes": []
-      },
-      {
-        "version": "0.17.28",
-        "tag": "omnicast-v0.17.28-d9df987d04",
-        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/omnicast-v0.17.28-d9df987d04",
-        "publishedAt": "2026-11-12T10:03:48Z",
-        "uploaded": true,
-        "prerelease": true,
-        "notes": [
-          "Optional secure-desktop support can relay clicks to Windows administrator prompts during a full-control session."
-        ]
       }
     ]
   },
