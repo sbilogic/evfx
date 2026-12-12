@@ -95,10 +95,10 @@
   "omnicast": {
     "base": "collection",
     "project": "Omnicast",
-    "version": "0.18.3",
+    "version": "0.18.4",
     "artifacts": [
-      "Omnicast/release/Omnicast-Setup-0.18.3.exe",
-      "Omnicast/release/Omnicast-Android-0.18.3.apk"
+      "Omnicast/release/Omnicast-Setup-0.18.4.exe",
+      "Omnicast/release/Omnicast-Android-0.18.4.apk"
     ]
   },
   "menu": {
