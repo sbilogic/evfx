@@ -721,30 +721,39 @@
     ]
   },
   "omnicast": {
-    "version": "0.18.4",
-    "publishedAt": "2026-12-12T19:06:09Z",
-    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/omnicast-v0.18.4-4eb8d11d66",
-    "tag": "omnicast-v0.18.4-4eb8d11d66",
+    "version": "0.18.5",
+    "publishedAt": "2026-12-12T19:23:54Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/omnicast-v0.18.5-7e4144343e",
+    "tag": "omnicast-v0.18.5-7e4144343e",
     "prerelease": true,
     "downloads": [
       {
-        "name": "Omnicast-Setup-0.18.4.exe",
-        "url": "https://github.com/sbilogic/evfx/releases/download/omnicast-v0.18.4-4eb8d11d66/Omnicast-Setup-0.18.4.exe",
-        "bytes": 120228864,
-        "sha256": "f1b0afccc391e8de2ee0aaf5d07fe0a4e410fc672aba5412df991b71c9de17c5",
+        "name": "Omnicast-Setup-0.18.5.exe",
+        "url": "https://github.com/sbilogic/evfx/releases/download/omnicast-v0.18.5-7e4144343e/Omnicast-Setup-0.18.5.exe",
+        "bytes": 120231936,
+        "sha256": "d978fbdc1a6093d2bb2c8295217e4fcc74bcf90663fb2edd17dc01734b704bbc",
         "primary": true,
-        "uploadedAt": "2026-12-12T19:05:49Z"
+        "uploadedAt": "2026-12-12T19:23:20Z"
       },
       {
-        "name": "Omnicast-Android-0.18.4.apk",
-        "url": "https://github.com/sbilogic/evfx/releases/download/omnicast-v0.18.4-4eb8d11d66/Omnicast-Android-0.18.4.apk",
+        "name": "Omnicast-Android-0.18.5.apk",
+        "url": "https://github.com/sbilogic/evfx/releases/download/omnicast-v0.18.5-7e4144343e/Omnicast-Android-0.18.5.apk",
         "bytes": 132483,
-        "sha256": "c8066269568354083c3c4cf5721a3413b9024020b2b8498ea427112b206a3eda",
+        "sha256": "360f7b9bb22bf97366a65503cf729dd76414429607bc4c8752eee5f89a6c0e14",
         "primary": false,
-        "uploadedAt": "2026-12-12T19:06:05Z"
+        "uploadedAt": "2026-12-12T19:23:52Z"
       }
     ],
     "history": [
+      {
+        "version": "0.18.5",
+        "tag": "omnicast-v0.18.5-7e4144343e",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/omnicast-v0.18.5-7e4144343e",
+        "publishedAt": "2026-12-12T19:23:20Z",
+        "uploaded": true,
+        "prerelease": true,
+        "notes": []
+      },
       {
         "version": "0.18.4",
         "tag": "omnicast-v0.18.4-4eb8d11d66",
@@ -759,15 +768,6 @@
         "tag": "omnicast-v0.18.3-7c3ac99788",
         "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/omnicast-v0.18.3-7c3ac99788",
         "publishedAt": "2026-12-12T18:59:46Z",
-        "uploaded": true,
-        "prerelease": true,
-        "notes": []
-      },
-      {
-        "version": "0.18.2",
-        "tag": "omnicast-v0.18.2-ed0a8054ef",
-        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/omnicast-v0.18.2-ed0a8054ef",
-        "publishedAt": "2026-12-12T18:02:32Z",
         "uploaded": true,
         "prerelease": true,
         "notes": []
