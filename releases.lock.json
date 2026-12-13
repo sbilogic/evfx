@@ -626,27 +626,27 @@
     ]
   },
   "sequencer": {
-    "version": "0.13.0",
-    "publishedAt": "2026-12-13T07:29:14Z",
-    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.13.0-57a1f74d40",
-    "tag": "sequencer-v0.13.0-57a1f74d40",
+    "version": "0.13.1",
+    "publishedAt": "2026-12-13T07:41:34Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.13.1-ee0e4ab53c",
+    "tag": "sequencer-v0.13.1-ee0e4ab53c",
     "prerelease": true,
     "downloads": [
       {
-        "name": "EVFX-Sequencer-0.13.0-Windows-x64-Setup.exe",
-        "url": "https://github.com/sbilogic/evfx/releases/download/sequencer-v0.13.0-57a1f74d40/EVFX-Sequencer-0.13.0-Windows-x64-Setup.exe",
-        "bytes": 182105088,
-        "sha256": "0cdbb2e8ccd471cb9b375685dd690b864c4a5abb91eedd099d85f078871f9620",
+        "name": "EVFX-Sequencer-0.13.1-Windows-x64-Setup.exe",
+        "url": "https://github.com/sbilogic/evfx/releases/download/sequencer-v0.13.1-ee0e4ab53c/EVFX-Sequencer-0.13.1-Windows-x64-Setup.exe",
+        "bytes": 182105600,
+        "sha256": "8ed00bf3921c392d270d04041f1830148e53fb69222a1d471325d01668932d95",
         "primary": true,
-        "uploadedAt": "2026-12-13T07:28:21Z"
+        "uploadedAt": "2026-12-13T07:40:49Z"
       },
       {
-        "name": "EVFX-Sequencer-0.13.0-Windows-x64-Portable.zip",
-        "url": "https://github.com/sbilogic/evfx/releases/download/sequencer-v0.13.0-57a1f74d40/EVFX-Sequencer-0.13.0-Windows-x64-Portable.zip",
-        "bytes": 182007506,
-        "sha256": "87f417179d4a48ac2119792183ec7efaf615df8d712244248b0501d25412f24a",
+        "name": "EVFX-Sequencer-0.13.1-Windows-x64-Portable.zip",
+        "url": "https://github.com/sbilogic/evfx/releases/download/sequencer-v0.13.1-ee0e4ab53c/EVFX-Sequencer-0.13.1-Windows-x64-Portable.zip",
+        "bytes": 182007762,
+        "sha256": "48e37733b33aaebcc986dcd554bb302dbd3ad860a7e5d07bc4dec5b11d25d23c",
         "primary": false,
-        "uploadedAt": "2026-12-13T07:28:49Z"
+        "uploadedAt": "2026-12-13T07:41:13Z"
       }
     ],
     "complete": {
@@ -682,6 +682,18 @@
     },
     "history": [
       {
+        "version": "0.13.1",
+        "tag": "sequencer-v0.13.1-ee0e4ab53c",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.13.1-ee0e4ab53c",
+        "publishedAt": "2026-12-13T07:40:49Z",
+        "uploaded": true,
+        "prerelease": true,
+        "notes": [
+          "Media, Inspect and Notes now share the top bar. The selected tab carries the shot name. Color controls and four plate slots sit together, with zoom and source details below the picture.",
+          "The timeline shows frame ticks, note markers and cached frames. In fullscreen you can switch wipe direction next to View and move between shots beside Grid on wide screens."
+        ]
+      },
+      {
         "version": "0.13.0",
         "tag": "sequencer-v0.13.0-57a1f74d40",
         "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.13.0-57a1f74d40",
@@ -700,15 +712,6 @@
         "notes": [
           "Submit bug reports and feature requests from the Help menu."
         ]
-      },
-      {
-        "version": "0.12.2",
-        "tag": "sequencer-v0.12.2-4b3c0e668f",
-        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.12.2-4b3c0e668f",
-        "publishedAt": "2026-11-11T11:52:20Z",
-        "uploaded": true,
-        "prerelease": true,
-        "notes": []
       }
     ]
   },
