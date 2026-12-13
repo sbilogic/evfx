@@ -626,33 +626,27 @@
     ]
   },
   "sequencer": {
-    "version": "0.12.3",
-    "publishedAt": "2026-11-11T12:00:31Z",
-    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.12.3-9943638aae",
-    "tag": "sequencer-v0.12.3-9943638aae",
-    "prerelease": false,
-    "review": {
-      "state": "complete",
-      "runtimeVerified": true,
-      "sha256": "77fbe5c6d37a08c1887b182f1ce83738933ced4f4926fd5acc0d1a4e3f0a5fd5",
-      "evidence": "EVFX Sequencer/evfx-release.json"
-    },
+    "version": "0.13.0",
+    "publishedAt": "2026-12-13T07:29:14Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.13.0-57a1f74d40",
+    "tag": "sequencer-v0.13.0-57a1f74d40",
+    "prerelease": true,
     "downloads": [
       {
-        "name": "EVFX-Sequencer-0.12.3-Windows-x64-Setup.exe",
-        "url": "https://github.com/sbilogic/evfx/releases/download/sequencer-v0.12.3-9943638aae/EVFX-Sequencer-0.12.3-Windows-x64-Setup.exe",
-        "bytes": 182102016,
-        "sha256": "77fbe5c6d37a08c1887b182f1ce83738933ced4f4926fd5acc0d1a4e3f0a5fd5",
+        "name": "EVFX-Sequencer-0.13.0-Windows-x64-Setup.exe",
+        "url": "https://github.com/sbilogic/evfx/releases/download/sequencer-v0.13.0-57a1f74d40/EVFX-Sequencer-0.13.0-Windows-x64-Setup.exe",
+        "bytes": 182105088,
+        "sha256": "0cdbb2e8ccd471cb9b375685dd690b864c4a5abb91eedd099d85f078871f9620",
         "primary": true,
-        "uploadedAt": "2026-11-11T11:59:39Z"
+        "uploadedAt": "2026-12-13T07:28:21Z"
       },
       {
-        "name": "EVFX-Sequencer-0.12.3-Windows-x64-Portable.zip",
-        "url": "https://github.com/sbilogic/evfx/releases/download/sequencer-v0.12.3-9943638aae/EVFX-Sequencer-0.12.3-Windows-x64-Portable.zip",
-        "bytes": 182004074,
-        "sha256": "1eef4e44dfbe19ebc03fbd7e4353441edf9006331f531823aa05e9f4334e4bf4",
+        "name": "EVFX-Sequencer-0.13.0-Windows-x64-Portable.zip",
+        "url": "https://github.com/sbilogic/evfx/releases/download/sequencer-v0.13.0-57a1f74d40/EVFX-Sequencer-0.13.0-Windows-x64-Portable.zip",
+        "bytes": 182007506,
+        "sha256": "87f417179d4a48ac2119792183ec7efaf615df8d712244248b0501d25412f24a",
         "primary": false,
-        "uploadedAt": "2026-11-11T12:00:06Z"
+        "uploadedAt": "2026-12-13T07:28:49Z"
       }
     ],
     "complete": {
@@ -688,6 +682,15 @@
     },
     "history": [
       {
+        "version": "0.13.0",
+        "tag": "sequencer-v0.13.0-57a1f74d40",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.13.0-57a1f74d40",
+        "publishedAt": "2026-12-13T07:28:21Z",
+        "uploaded": true,
+        "prerelease": true,
+        "notes": []
+      },
+      {
         "version": "0.12.3",
         "tag": "sequencer-v0.12.3-9943638aae",
         "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.12.3-9943638aae",
@@ -706,17 +709,6 @@
         "uploaded": true,
         "prerelease": true,
         "notes": []
-      },
-      {
-        "version": "0.12.1",
-        "tag": "sequencer-v0.12.1-7aa90ec001",
-        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.12.1-7aa90ec001",
-        "publishedAt": "2026-11-11T11:23:12Z",
-        "uploaded": true,
-        "prerelease": false,
-        "notes": [
-          "Report bugs and request features with feedback forms and a clipboard fallback."
-        ]
       }
     ]
   },
