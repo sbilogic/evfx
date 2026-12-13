@@ -626,27 +626,27 @@
     ]
   },
   "sequencer": {
-    "version": "0.13.1",
-    "publishedAt": "2026-12-13T07:41:34Z",
-    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.13.1-ee0e4ab53c",
-    "tag": "sequencer-v0.13.1-ee0e4ab53c",
+    "version": "0.14.0",
+    "publishedAt": "2026-12-13T10:17:14Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.14.0-f52ddee4ce",
+    "tag": "sequencer-v0.14.0-f52ddee4ce",
     "prerelease": true,
     "downloads": [
       {
-        "name": "EVFX-Sequencer-0.13.1-Windows-x64-Setup.exe",
-        "url": "https://github.com/sbilogic/evfx/releases/download/sequencer-v0.13.1-ee0e4ab53c/EVFX-Sequencer-0.13.1-Windows-x64-Setup.exe",
-        "bytes": 182105600,
-        "sha256": "8ed00bf3921c392d270d04041f1830148e53fb69222a1d471325d01668932d95",
+        "name": "EVFX-Sequencer-0.14.0-Windows-x64-Setup.exe",
+        "url": "https://github.com/sbilogic/evfx/releases/download/sequencer-v0.14.0-f52ddee4ce/EVFX-Sequencer-0.14.0-Windows-x64-Setup.exe",
+        "bytes": 182172160,
+        "sha256": "78beff9b31c0de2c51796221019e856a4fa3d35421d5a590c95c0e3bb0ae581f",
         "primary": true,
-        "uploadedAt": "2026-12-13T07:40:49Z"
+        "uploadedAt": "2026-12-13T10:14:09Z"
       },
       {
-        "name": "EVFX-Sequencer-0.13.1-Windows-x64-Portable.zip",
-        "url": "https://github.com/sbilogic/evfx/releases/download/sequencer-v0.13.1-ee0e4ab53c/EVFX-Sequencer-0.13.1-Windows-x64-Portable.zip",
-        "bytes": 182007762,
-        "sha256": "48e37733b33aaebcc986dcd554bb302dbd3ad860a7e5d07bc4dec5b11d25d23c",
+        "name": "EVFX-Sequencer-0.14.0-Windows-x64-Portable.zip",
+        "url": "https://github.com/sbilogic/evfx/releases/download/sequencer-v0.14.0-f52ddee4ce/EVFX-Sequencer-0.14.0-Windows-x64-Portable.zip",
+        "bytes": 182074438,
+        "sha256": "ff54f85c183223f185d7db74195b055895dd0a768fa99c44830db217603bb97d",
         "primary": false,
-        "uploadedAt": "2026-12-13T07:41:13Z"
+        "uploadedAt": "2026-12-13T10:16:46Z"
       }
     ],
     "complete": {
@@ -682,6 +682,18 @@
     },
     "history": [
       {
+        "version": "0.14.0",
+        "tag": "sequencer-v0.14.0-f52ddee4ce",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.14.0-f52ddee4ce",
+        "publishedAt": "2026-12-13T10:14:09Z",
+        "uploaded": true,
+        "prerelease": true,
+        "notes": [
+          "69 Windows release tests passed. These include histogram sampling bounds, integer and float channel bins, thumbnail size, alpha and aspect preservation.",
+          "The 151-frame review clip had the same decoder start and output frame counts with the filmstrip open and closed. The cursor preview stayed independent of the selected frame."
+        ]
+      },
+      {
         "version": "0.13.1",
         "tag": "sequencer-v0.13.1-ee0e4ab53c",
         "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.13.1-ee0e4ab53c",
@@ -701,17 +713,6 @@
         "uploaded": true,
         "prerelease": true,
         "notes": []
-      },
-      {
-        "version": "0.12.3",
-        "tag": "sequencer-v0.12.3-9943638aae",
-        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.12.3-9943638aae",
-        "publishedAt": "2026-11-11T11:59:39Z",
-        "uploaded": true,
-        "prerelease": false,
-        "notes": [
-          "Submit bug reports and feature requests from the Help menu."
-        ]
       }
     ]
   },
