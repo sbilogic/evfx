@@ -626,27 +626,27 @@
     ]
   },
   "sequencer": {
-    "version": "0.14.0",
-    "publishedAt": "2026-12-13T10:17:14Z",
-    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.14.0-f52ddee4ce",
-    "tag": "sequencer-v0.14.0-f52ddee4ce",
+    "version": "0.15.0",
+    "publishedAt": "2026-12-14T18:30:08Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.15.0-d47153b41a",
+    "tag": "sequencer-v0.15.0-d47153b41a",
     "prerelease": true,
     "downloads": [
       {
-        "name": "EVFX-Sequencer-0.14.0-Windows-x64-Setup.exe",
-        "url": "https://github.com/sbilogic/evfx/releases/download/sequencer-v0.14.0-f52ddee4ce/EVFX-Sequencer-0.14.0-Windows-x64-Setup.exe",
-        "bytes": 182172160,
-        "sha256": "78beff9b31c0de2c51796221019e856a4fa3d35421d5a590c95c0e3bb0ae581f",
+        "name": "EVFX-Sequencer-0.15.0-Windows-x64-Setup.exe",
+        "url": "https://github.com/sbilogic/evfx/releases/download/sequencer-v0.15.0-d47153b41a/EVFX-Sequencer-0.15.0-Windows-x64-Setup.exe",
+        "bytes": 182265344,
+        "sha256": "bce0bc4101896f8434545590132d8a81a344021baa5152d79ca0347e530ff9ee",
         "primary": true,
-        "uploadedAt": "2026-12-13T10:14:09Z"
+        "uploadedAt": "2026-12-14T18:28:23Z"
       },
       {
-        "name": "EVFX-Sequencer-0.14.0-Windows-x64-Portable.zip",
-        "url": "https://github.com/sbilogic/evfx/releases/download/sequencer-v0.14.0-f52ddee4ce/EVFX-Sequencer-0.14.0-Windows-x64-Portable.zip",
-        "bytes": 182074438,
-        "sha256": "ff54f85c183223f185d7db74195b055895dd0a768fa99c44830db217603bb97d",
+        "name": "EVFX-Sequencer-0.15.0-Windows-x64-Portable.zip",
+        "url": "https://github.com/sbilogic/evfx/releases/download/sequencer-v0.15.0-d47153b41a/EVFX-Sequencer-0.15.0-Windows-x64-Portable.zip",
+        "bytes": 182167831,
+        "sha256": "55124281947638bec5666eba5f5eb8875fcb3b08cd09843250e2bd785e78c792",
         "primary": false,
-        "uploadedAt": "2026-12-13T10:16:46Z"
+        "uploadedAt": "2026-12-14T18:29:18Z"
       }
     ],
     "complete": {
@@ -682,6 +682,18 @@
     },
     "history": [
       {
+        "version": "0.15.0",
+        "tag": "sequencer-v0.15.0-d47153b41a",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.15.0-d47153b41a",
+        "publishedAt": "2026-12-14T18:28:23Z",
+        "uploaded": true,
+        "prerelease": true,
+        "notes": [
+          "All 72 release tests passed. The three movie audio tests passed six more runs.",
+          "Native Windows playback sent a low-level tone to the default audio output."
+        ]
+      },
+      {
         "version": "0.14.0",
         "tag": "sequencer-v0.14.0-f52ddee4ce",
         "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.14.0-f52ddee4ce",
@@ -704,43 +716,43 @@
           "Media, Inspect and Notes now share the top bar. The selected tab carries the shot name. Color controls and four plate slots sit together, with zoom and source details below the picture.",
           "The timeline shows frame ticks, note markers and cached frames. In fullscreen you can switch wipe direction next to View and move between shots beside Grid on wide screens."
         ]
-      },
-      {
-        "version": "0.13.0",
-        "tag": "sequencer-v0.13.0-57a1f74d40",
-        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/sequencer-v0.13.0-57a1f74d40",
-        "publishedAt": "2026-12-13T07:28:21Z",
-        "uploaded": true,
-        "prerelease": true,
-        "notes": []
       }
     ]
   },
   "omnicast": {
-    "version": "0.18.5",
-    "publishedAt": "2026-12-12T19:23:54Z",
-    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/omnicast-v0.18.5-7e4144343e",
-    "tag": "omnicast-v0.18.5-7e4144343e",
+    "version": "0.18.6",
+    "publishedAt": "2026-12-14T18:30:47Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/omnicast-v0.18.6-c83cc8f4a7",
+    "tag": "omnicast-v0.18.6-c83cc8f4a7",
     "prerelease": true,
     "downloads": [
       {
-        "name": "Omnicast-Setup-0.18.5.exe",
-        "url": "https://github.com/sbilogic/evfx/releases/download/omnicast-v0.18.5-7e4144343e/Omnicast-Setup-0.18.5.exe",
-        "bytes": 120231936,
-        "sha256": "d978fbdc1a6093d2bb2c8295217e4fcc74bcf90663fb2edd17dc01734b704bbc",
+        "name": "Omnicast-Setup-0.18.6.exe",
+        "url": "https://github.com/sbilogic/evfx/releases/download/omnicast-v0.18.6-c83cc8f4a7/Omnicast-Setup-0.18.6.exe",
+        "bytes": 120246784,
+        "sha256": "f17d541887453af2786382198dea5e3e7fe601e07c629bd6b092685cff4995c5",
         "primary": true,
-        "uploadedAt": "2026-12-12T19:23:20Z"
+        "uploadedAt": "2026-12-14T18:30:10Z"
       },
       {
-        "name": "Omnicast-Android-0.18.5.apk",
-        "url": "https://github.com/sbilogic/evfx/releases/download/omnicast-v0.18.5-7e4144343e/Omnicast-Android-0.18.5.apk",
+        "name": "Omnicast-Android-0.18.6.apk",
+        "url": "https://github.com/sbilogic/evfx/releases/download/omnicast-v0.18.6-c83cc8f4a7/Omnicast-Android-0.18.6.apk",
         "bytes": 132483,
-        "sha256": "360f7b9bb22bf97366a65503cf729dd76414429607bc4c8752eee5f89a6c0e14",
+        "sha256": "e718adce54b99f1a2a9cc55cddb4c4432d4099e284f438cc731c53cb3dc1a84a",
         "primary": false,
-        "uploadedAt": "2026-12-12T19:23:52Z"
+        "uploadedAt": "2026-12-14T18:30:45Z"
       }
     ],
     "history": [
+      {
+        "version": "0.18.6",
+        "tag": "omnicast-v0.18.6-c83cc8f4a7",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/omnicast-v0.18.6-c83cc8f4a7",
+        "publishedAt": "2026-12-14T18:30:10Z",
+        "uploaded": true,
+        "prerelease": true,
+        "notes": []
+      },
       {
         "version": "0.18.5",
         "tag": "omnicast-v0.18.5-7e4144343e",
@@ -755,15 +767,6 @@
         "tag": "omnicast-v0.18.4-4eb8d11d66",
         "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/omnicast-v0.18.4-4eb8d11d66",
         "publishedAt": "2026-12-12T19:05:49Z",
-        "uploaded": true,
-        "prerelease": true,
-        "notes": []
-      },
-      {
-        "version": "0.18.3",
-        "tag": "omnicast-v0.18.3-7c3ac99788",
-        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/omnicast-v0.18.3-7c3ac99788",
-        "publishedAt": "2026-12-12T18:59:46Z",
         "uploaded": true,
         "prerelease": true,
         "notes": []

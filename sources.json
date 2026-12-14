@@ -78,10 +78,10 @@
   "sequencer": {
     "base": "collection",
     "project": "EVFX Sequencer",
-    "version": "0.14.0",
+    "version": "0.15.0",
     "artifacts": [
-      "EVFX Sequencer/release/EVFX-Sequencer-0.14.0-Windows-x64-Setup.exe",
-      "EVFX Sequencer/release/EVFX-Sequencer-0.14.0-Windows-x64-Portable.zip"
+      "EVFX Sequencer/release/EVFX-Sequencer-0.15.0-Windows-x64-Setup.exe",
+      "EVFX Sequencer/release/EVFX-Sequencer-0.15.0-Windows-x64-Portable.zip"
     ],
     "review": {
       "state": "complete",
@@ -95,10 +95,10 @@
   "omnicast": {
     "base": "collection",
     "project": "Omnicast",
-    "version": "0.18.5",
+    "version": "0.18.6",
     "artifacts": [
-      "Omnicast/release/Omnicast-Setup-0.18.5.exe",
-      "Omnicast/release/Omnicast-Android-0.18.5.apk"
+      "Omnicast/release/Omnicast-Setup-0.18.6.exe",
+      "Omnicast/release/Omnicast-Android-0.18.6.apk"
     ]
   },
   "menu": {
