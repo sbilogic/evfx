@@ -775,18 +775,18 @@
   },
   "menu": {
     "version": null,
-    "publishedAt": "2026-12-15T17:02:15Z",
-    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/menu-snapshot-51bec0ee9f",
-    "tag": "menu-snapshot-51bec0ee9f",
+    "publishedAt": "2026-12-15T17:20:37Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/menu-snapshot-a3a96e22d9",
+    "tag": "menu-snapshot-a3a96e22d9",
     "prerelease": true,
     "downloads": [
       {
         "name": "EVFX-menu-snapshot.zip",
-        "url": "https://github.com/sbilogic/evfx/releases/download/menu-snapshot-51bec0ee9f/EVFX-menu-snapshot.zip",
-        "bytes": 195021,
-        "sha256": "18b59f159b2be6b01a3c81b49782220a1e54be6e5b09347a9946b42f08032912",
+        "url": "https://github.com/sbilogic/evfx/releases/download/menu-snapshot-a3a96e22d9/EVFX-menu-snapshot.zip",
+        "bytes": 275779,
+        "sha256": "7ccf3324ec713e966b974bbaf676f0f72415890c8a7c9cb523acb3ac63dc899f",
         "primary": true,
-        "uploadedAt": "2026-12-15T17:02:13Z"
+        "uploadedAt": "2026-12-15T17:20:35Z"
       }
     ],
     "complete": {
@@ -815,6 +815,15 @@
     "history": [
       {
         "version": null,
+        "tag": "menu-snapshot-a3a96e22d9",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/menu-snapshot-a3a96e22d9",
+        "publishedAt": "2026-12-15T17:20:35Z",
+        "uploaded": true,
+        "prerelease": true,
+        "notes": []
+      },
+      {
+        "version": null,
         "tag": "menu-snapshot-51bec0ee9f",
         "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/menu-snapshot-51bec0ee9f",
         "publishedAt": "2026-12-15T17:02:13Z",
@@ -834,22 +843,31 @@
     ]
   },
   "corridor-key": {
-    "version": "0.19.2",
-    "publishedAt": "2026-12-15T17:02:24Z",
-    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/corridor-key-v0.19.2-0b43af99a9",
-    "tag": "corridor-key-v0.19.2-0b43af99a9",
+    "version": "0.20.0",
+    "publishedAt": "2026-12-15T17:20:47Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/corridor-key-v0.20.0-3640051442",
+    "tag": "corridor-key-v0.20.0-3640051442",
     "prerelease": true,
     "downloads": [
       {
-        "name": "EVFX-Corridor-Key-2.0-0.19.2-Windows-x64-Setup.exe",
-        "url": "https://github.com/sbilogic/evfx/releases/download/corridor-key-v0.19.2-0b43af99a9/EVFX-Corridor-Key-2.0-0.19.2-Windows-x64-Setup.exe",
-        "bytes": 18638333,
-        "sha256": "d7bfd1346e6ea3378c11e613aab0762592411cc05585f95218a1737aa8cf4f74",
+        "name": "EVFX-Corridor-Key-2.0-0.20.0-Windows-x64-Setup.exe",
+        "url": "https://github.com/sbilogic/evfx/releases/download/corridor-key-v0.20.0-3640051442/EVFX-Corridor-Key-2.0-0.20.0-Windows-x64-Setup.exe",
+        "bytes": 18670920,
+        "sha256": "d8bf05a00a5af15e3e6b4d0c9686b1b0b0b1b997b4e50bbde417a77efc7f4c58",
         "primary": true,
-        "uploadedAt": "2026-12-15T17:02:17Z"
+        "uploadedAt": "2026-12-15T17:20:38Z"
       }
     ],
     "history": [
+      {
+        "version": "0.20.0",
+        "tag": "corridor-key-v0.20.0-3640051442",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/corridor-key-v0.20.0-3640051442",
+        "publishedAt": "2026-12-15T17:20:38Z",
+        "uploaded": true,
+        "prerelease": true,
+        "notes": []
+      },
       {
         "version": "0.19.2",
         "tag": "corridor-key-v0.19.2-0b43af99a9",
@@ -868,17 +886,6 @@
         "prerelease": true,
         "notes": [
           "Choose an export folder when rendering or queueing; it is remembered for later exports."
-        ]
-      },
-      {
-        "version": "0.19.0",
-        "tag": "corridor-key-v0.19.0-822c713eb3",
-        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/corridor-key-v0.19.0-822c713eb3",
-        "publishedAt": "2026-11-05T20:22:18Z",
-        "uploaded": true,
-        "prerelease": true,
-        "notes": [
-          "Queue multiple clips in Batch render and download verified software updates."
         ]
       }
     ]
