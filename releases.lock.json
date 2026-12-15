@@ -843,22 +843,31 @@
     ]
   },
   "corridor-key": {
-    "version": "0.20.0",
-    "publishedAt": "2026-12-15T17:20:47Z",
-    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/corridor-key-v0.20.0-3640051442",
-    "tag": "corridor-key-v0.20.0-3640051442",
+    "version": "0.20.1",
+    "publishedAt": "2026-12-15T18:10:42Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/corridor-key-v0.20.1-1147559eb2",
+    "tag": "corridor-key-v0.20.1-1147559eb2",
     "prerelease": true,
     "downloads": [
       {
-        "name": "EVFX-Corridor-Key-2.0-0.20.0-Windows-x64-Setup.exe",
-        "url": "https://github.com/sbilogic/evfx/releases/download/corridor-key-v0.20.0-3640051442/EVFX-Corridor-Key-2.0-0.20.0-Windows-x64-Setup.exe",
-        "bytes": 18670920,
-        "sha256": "d8bf05a00a5af15e3e6b4d0c9686b1b0b0b1b997b4e50bbde417a77efc7f4c58",
+        "name": "EVFX-Corridor-Key-2.0-0.20.1-Windows-x64-Setup.exe",
+        "url": "https://github.com/sbilogic/evfx/releases/download/corridor-key-v0.20.1-1147559eb2/EVFX-Corridor-Key-2.0-0.20.1-Windows-x64-Setup.exe",
+        "bytes": 18679446,
+        "sha256": "7bb1b0cc325d7745fe98f5d0ea8d859af5087a62f87c1f6dd7c110b1f3c156f9",
         "primary": true,
-        "uploadedAt": "2026-12-15T17:20:38Z"
+        "uploadedAt": "2026-12-15T18:10:36Z"
       }
     ],
     "history": [
+      {
+        "version": "0.20.1",
+        "tag": "corridor-key-v0.20.1-1147559eb2",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/corridor-key-v0.20.1-1147559eb2",
+        "publishedAt": "2026-12-15T18:10:36Z",
+        "uploaded": true,
+        "prerelease": true,
+        "notes": []
+      },
       {
         "version": "0.20.0",
         "tag": "corridor-key-v0.20.0-3640051442",
@@ -876,17 +885,6 @@
         "uploaded": true,
         "prerelease": true,
         "notes": []
-      },
-      {
-        "version": "0.19.1",
-        "tag": "corridor-key-v0.19.1-d3c0bb5b50",
-        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/corridor-key-v0.19.1-d3c0bb5b50",
-        "publishedAt": "2026-11-05T20:51:30Z",
-        "uploaded": true,
-        "prerelease": true,
-        "notes": [
-          "Choose an export folder when rendering or queueing; it is remembered for later exports."
-        ]
       }
     ]
   },
