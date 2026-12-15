@@ -775,24 +775,18 @@
   },
   "menu": {
     "version": null,
-    "publishedAt": "2026-10-31T00:42:58Z",
-    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/menu-snapshot-bb04c29611",
-    "tag": "menu-snapshot-bb04c29611",
-    "prerelease": false,
-    "review": {
-      "state": "complete",
-      "runtimeVerified": true,
-      "sha256": "49844778142bb9d834d7de9969d367a82442a451c2de8a53bb30aeac6fe0437c",
-      "evidence": "EVFX Menu/README.md and bin/validation.json: tested processing formats and bundled encoder verification; supported input limits remain explicit."
-    },
+    "publishedAt": "2026-12-15T17:02:15Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/menu-snapshot-51bec0ee9f",
+    "tag": "menu-snapshot-51bec0ee9f",
+    "prerelease": true,
     "downloads": [
       {
         "name": "EVFX-menu-snapshot.zip",
-        "url": "https://github.com/sbilogic/evfx/releases/download/menu-snapshot-bb04c29611/EVFX-menu-snapshot.zip",
-        "bytes": 194925,
-        "sha256": "49844778142bb9d834d7de9969d367a82442a451c2de8a53bb30aeac6fe0437c",
+        "url": "https://github.com/sbilogic/evfx/releases/download/menu-snapshot-51bec0ee9f/EVFX-menu-snapshot.zip",
+        "bytes": 195021,
+        "sha256": "18b59f159b2be6b01a3c81b49782220a1e54be6e5b09347a9946b42f08032912",
         "primary": true,
-        "uploadedAt": "2026-10-31T00:42:56Z"
+        "uploadedAt": "2026-12-15T17:02:13Z"
       }
     ],
     "complete": {
@@ -821,6 +815,15 @@
     "history": [
       {
         "version": null,
+        "tag": "menu-snapshot-51bec0ee9f",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/menu-snapshot-51bec0ee9f",
+        "publishedAt": "2026-12-15T17:02:13Z",
+        "uploaded": true,
+        "prerelease": true,
+        "notes": []
+      },
+      {
+        "version": null,
         "tag": "menu-snapshot-bb04c29611",
         "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/menu-snapshot-bb04c29611",
         "publishedAt": "2026-10-31T00:42:56Z",
@@ -831,22 +834,31 @@
     ]
   },
   "corridor-key": {
-    "version": "0.19.1",
-    "publishedAt": "2026-11-05T20:51:36Z",
-    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/corridor-key-v0.19.1-d3c0bb5b50",
-    "tag": "corridor-key-v0.19.1-d3c0bb5b50",
+    "version": "0.19.2",
+    "publishedAt": "2026-12-15T17:02:24Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/corridor-key-v0.19.2-0b43af99a9",
+    "tag": "corridor-key-v0.19.2-0b43af99a9",
     "prerelease": true,
     "downloads": [
       {
-        "name": "EVFX-Corridor-Key-2.0-0.19.1-Windows-x64-Setup.exe",
-        "url": "https://github.com/sbilogic/evfx/releases/download/corridor-key-v0.19.1-d3c0bb5b50/EVFX-Corridor-Key-2.0-0.19.1-Windows-x64-Setup.exe",
-        "bytes": 18631078,
-        "sha256": "b9d337651ed2ff1b8ffec9d9a6bafff1b87ccbf6cb3a4a1b3b2d4ae5ca340046",
+        "name": "EVFX-Corridor-Key-2.0-0.19.2-Windows-x64-Setup.exe",
+        "url": "https://github.com/sbilogic/evfx/releases/download/corridor-key-v0.19.2-0b43af99a9/EVFX-Corridor-Key-2.0-0.19.2-Windows-x64-Setup.exe",
+        "bytes": 18638333,
+        "sha256": "d7bfd1346e6ea3378c11e613aab0762592411cc05585f95218a1737aa8cf4f74",
         "primary": true,
-        "uploadedAt": "2026-11-05T20:51:30Z"
+        "uploadedAt": "2026-12-15T17:02:17Z"
       }
     ],
     "history": [
+      {
+        "version": "0.19.2",
+        "tag": "corridor-key-v0.19.2-0b43af99a9",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/corridor-key-v0.19.2-0b43af99a9",
+        "publishedAt": "2026-12-15T17:02:17Z",
+        "uploaded": true,
+        "prerelease": true,
+        "notes": []
+      },
       {
         "version": "0.19.1",
         "tag": "corridor-key-v0.19.1-d3c0bb5b50",
@@ -867,17 +879,6 @@
         "prerelease": true,
         "notes": [
           "Queue multiple clips in Batch render and download verified software updates."
-        ]
-      },
-      {
-        "version": "0.18.0",
-        "tag": "corridor-key-v0.18.0-5559f2b3f2",
-        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/corridor-key-v0.18.0-5559f2b3f2",
-        "publishedAt": "2026-11-05T19:49:31Z",
-        "uploaded": true,
-        "prerelease": true,
-        "notes": [
-          "Import multiple clips and queue them for batch rendering with their saved masks, crop and color settings."
         ]
       }
     ]
