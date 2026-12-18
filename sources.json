@@ -265,5 +265,15 @@
       "sha256": "381692f813997047d74a888113d03591ff9292c7cf23d2dd74b28166032155a2",
       "evidence": "EVFX RealBloom/evfx-release.json"
     }
+  },
+  "temporal-stack": {
+    "base": "collection",
+    "project": "EVFX TemporalStack",
+    "version": "1.0.0",
+    "files": [
+      "EVFX TemporalStack/build/dist/EVFX_TemporalStack.aex"
+    ],
+    "build": 1,
+    "aeVersion": 525825
   }
 }

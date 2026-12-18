@@ -775,18 +775,18 @@
   },
   "menu": {
     "version": null,
-    "publishedAt": "2026-12-15T17:20:37Z",
-    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/menu-snapshot-a3a96e22d9",
-    "tag": "menu-snapshot-a3a96e22d9",
+    "publishedAt": "2026-12-18T15:33:32Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/menu-snapshot-d35a0273f6",
+    "tag": "menu-snapshot-d35a0273f6",
     "prerelease": true,
     "downloads": [
       {
         "name": "EVFX-menu-snapshot.zip",
-        "url": "https://github.com/sbilogic/evfx/releases/download/menu-snapshot-a3a96e22d9/EVFX-menu-snapshot.zip",
-        "bytes": 275779,
-        "sha256": "7ccf3324ec713e966b974bbaf676f0f72415890c8a7c9cb523acb3ac63dc899f",
+        "url": "https://github.com/sbilogic/evfx/releases/download/menu-snapshot-d35a0273f6/EVFX-menu-snapshot.zip",
+        "bytes": 303580,
+        "sha256": "905163f6f154aa2dc7dd0b16987b475caecc55a1bfee33bca76b7a0d2a3719a5",
         "primary": true,
-        "uploadedAt": "2026-12-15T17:20:35Z"
+        "uploadedAt": "2026-12-18T15:33:30Z"
       }
     ],
     "complete": {
@@ -815,6 +815,15 @@
     "history": [
       {
         "version": null,
+        "tag": "menu-snapshot-d35a0273f6",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/menu-snapshot-d35a0273f6",
+        "publishedAt": "2026-12-18T15:33:30Z",
+        "uploaded": true,
+        "prerelease": true,
+        "notes": []
+      },
+      {
+        "version": null,
         "tag": "menu-snapshot-a3a96e22d9",
         "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/menu-snapshot-a3a96e22d9",
         "publishedAt": "2026-12-15T17:20:35Z",
@@ -829,15 +838,6 @@
         "publishedAt": "2026-12-15T17:02:13Z",
         "uploaded": true,
         "prerelease": true,
-        "notes": []
-      },
-      {
-        "version": null,
-        "tag": "menu-snapshot-bb04c29611",
-        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/menu-snapshot-bb04c29611",
-        "publishedAt": "2026-10-31T00:42:56Z",
-        "uploaded": true,
-        "prerelease": false,
         "notes": []
       }
     ]
@@ -1029,6 +1029,41 @@
         "publishedAt": "2026-12-02T22:53:10Z",
         "uploaded": true,
         "prerelease": false,
+        "notes": []
+      }
+    ]
+  },
+  "temporal-stack": {
+    "version": "1.0.0",
+    "build": 1,
+    "aeVersion": 525825,
+    "binary": {
+      "name": "EVFX_TemporalStack.aex",
+      "sha256": "5c74f0cff79fa9990b4c1b27bae4d311e48594cfe2f8150671d02fc47da88477"
+    },
+    "publishedAt": "2026-12-18T15:33:35Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/temporal-stack-v1.0.0-f544f73f1a",
+    "tag": "temporal-stack-v1.0.0-f544f73f1a",
+    "prerelease": true,
+    "downloads": [
+      {
+        "name": "EVFX-temporal-stack-1.0.0.zip",
+        "url": "https://github.com/sbilogic/evfx/releases/download/temporal-stack-v1.0.0-f544f73f1a/EVFX-temporal-stack-1.0.0.zip",
+        "bytes": 85728,
+        "sha256": "9e3d3174ca80024de1a5cb8427c3f9b4f09e0f14cde8616c9e473ea32596c475",
+        "primary": true,
+        "uploadedAt": "2026-12-18T15:33:33Z"
+      }
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "build": 1,
+        "tag": "temporal-stack-v1.0.0-f544f73f1a",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/temporal-stack-v1.0.0-f544f73f1a",
+        "publishedAt": "2026-12-18T15:33:33Z",
+        "uploaded": true,
+        "prerelease": true,
         "notes": []
       }
     ]

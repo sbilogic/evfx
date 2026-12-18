@@ -618,6 +618,38 @@
           "folder": "Real Bloom"
         }
       }
+    },
+    {
+      "id": "temporal-stack",
+      "name": "TemporalStack",
+      "host": "After Effects",
+      "category": "ae",
+      "kind": "Plugin",
+      "art": "screen",
+      "description": "Multi-frame temporal median, clean plate extractor, long-exposure stacker, and motion matte generator for Adobe After Effects.",
+      "detail": "Multi-frame temporal median, clean plate extractor, long-exposure stacker, and motion matte generator for Adobe After Effects.",
+      "requirements": "Windows x64 · After Effects",
+      "install": "Extract the ZIP and follow the included installation instructions.",
+      "status": "preview",
+      "autoDiscovered": true,
+      "readiness": {
+        "state": "unverified",
+        "releaseTag": null,
+        "reviewedAt": "2026-12-18",
+        "evidence": "EVFX TemporalStack: automatically discovered distribution",
+        "note": "Newly discovered build; runtime readiness has not been verified."
+      },
+      "projectAliases": [],
+      "aliases": [],
+      "localProject": {
+        "identity": "f56bdc16-61d5-4273-bac6-b794d3ae5523",
+        "base": "collection",
+        "project": "EVFX TemporalStack",
+        "names": {
+          "readme": "TemporalStack",
+          "folder": "Temporal Stack"
+        }
+      }
     }
   ],
   "retired": [
