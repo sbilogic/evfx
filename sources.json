@@ -285,5 +285,15 @@
     ],
     "build": 1,
     "aeVersion": 525825
+  },
+  "dead-pixel": {
+    "base": "collection",
+    "project": "EVFX DeadPixel",
+    "version": "1.0.0",
+    "files": [
+      "EVFX DeadPixel/build/dist/EVFX_DeadPixel.aex"
+    ],
+    "build": 1,
+    "aeVersion": 525825
   }
 }

@@ -1102,5 +1102,40 @@
         "notes": []
       }
     ]
+  },
+  "dead-pixel": {
+    "version": "1.0.0",
+    "build": 1,
+    "aeVersion": 525825,
+    "binary": {
+      "name": "EVFX_DeadPixel.aex",
+      "sha256": "2267f3a6f1d18a09e02c1598c9744228982ae2e5c1e17755821eecb2eb9884c7"
+    },
+    "publishedAt": "2026-12-18T16:02:40Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/dead-pixel-v1.0.0-8b9a0818e3",
+    "tag": "dead-pixel-v1.0.0-8b9a0818e3",
+    "prerelease": true,
+    "downloads": [
+      {
+        "name": "EVFX-dead-pixel-1.0.0.zip",
+        "url": "https://github.com/sbilogic/evfx/releases/download/dead-pixel-v1.0.0-8b9a0818e3/EVFX-dead-pixel-1.0.0.zip",
+        "bytes": 86347,
+        "sha256": "76364894082c7232e94434f3a0f873de04fdd32382dc545b9350d988b606c852",
+        "primary": true,
+        "uploadedAt": "2026-12-18T16:02:38Z"
+      }
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "build": 1,
+        "tag": "dead-pixel-v1.0.0-8b9a0818e3",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/dead-pixel-v1.0.0-8b9a0818e3",
+        "publishedAt": "2026-12-18T16:02:38Z",
+        "uploaded": true,
+        "prerelease": true,
+        "notes": []
+      }
+    ]
   }
 }

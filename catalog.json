@@ -682,6 +682,38 @@
           "folder": "Multi Band"
         }
       }
+    },
+    {
+      "id": "dead-pixel",
+      "name": "DeadPixel",
+      "host": "After Effects",
+      "category": "ae",
+      "kind": "Plugin",
+      "art": "screen",
+      "description": "Stationary hot and dead camera sensor pixel detector and edge-directed harmonic inpainter for Adobe After Effects.",
+      "detail": "Stationary hot and dead camera sensor pixel detector and edge-directed harmonic inpainter for Adobe After Effects.",
+      "requirements": "Windows x64 · After Effects",
+      "install": "Extract the ZIP and follow the included installation instructions.",
+      "status": "preview",
+      "autoDiscovered": true,
+      "readiness": {
+        "state": "unverified",
+        "releaseTag": null,
+        "reviewedAt": "2026-12-18",
+        "evidence": "EVFX DeadPixel: automatically discovered distribution",
+        "note": "Newly discovered build; runtime readiness has not been verified."
+      },
+      "projectAliases": [],
+      "aliases": [],
+      "localProject": {
+        "identity": "49736e28-b575-47d6-9170-864ae5278308",
+        "base": "collection",
+        "project": "EVFX DeadPixel",
+        "names": {
+          "readme": "DeadPixel",
+          "folder": "Dead Pixel"
+        }
+      }
     }
   ],
   "retired": [
