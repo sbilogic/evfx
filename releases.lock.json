@@ -1067,5 +1067,40 @@
         "notes": []
       }
     ]
+  },
+  "multi-band": {
+    "version": "1.0.0",
+    "build": 1,
+    "aeVersion": 525825,
+    "binary": {
+      "name": "EVFX_MultiBand.aex",
+      "sha256": "c877d3a79fdc228bc00ce4365e7e32146833631f755dc647263070da95e35e8f"
+    },
+    "publishedAt": "2026-12-18T15:59:16Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/multi-band-v1.0.0-9cb12a8ae0",
+    "tag": "multi-band-v1.0.0-9cb12a8ae0",
+    "prerelease": true,
+    "downloads": [
+      {
+        "name": "EVFX-multi-band-1.0.0.zip",
+        "url": "https://github.com/sbilogic/evfx/releases/download/multi-band-v1.0.0-9cb12a8ae0/EVFX-multi-band-1.0.0.zip",
+        "bytes": 96507,
+        "sha256": "9cbb8943a5ab9977f7d696838db9764b860b9cc884b9a0d8177062a90b50ce05",
+        "primary": true,
+        "uploadedAt": "2026-12-18T15:59:14Z"
+      }
+    ],
+    "history": [
+      {
+        "version": "1.0.0",
+        "build": 1,
+        "tag": "multi-band-v1.0.0-9cb12a8ae0",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/multi-band-v1.0.0-9cb12a8ae0",
+        "publishedAt": "2026-12-18T15:59:14Z",
+        "uploaded": true,
+        "prerelease": true,
+        "notes": []
+      }
+    ]
   }
 }

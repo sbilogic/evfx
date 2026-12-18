@@ -650,6 +650,38 @@
           "folder": "Temporal Stack"
         }
       }
+    },
+    {
+      "id": "multi-band",
+      "name": "MultiBand",
+      "host": "After Effects",
+      "category": "ae",
+      "kind": "Plugin",
+      "art": "screen",
+      "description": "Halo-free edge-preserving 4-band frequency separation for Adobe After Effects powered by cascaded Guided Image Filters.",
+      "detail": "Halo-free edge-preserving 4-band frequency separation for Adobe After Effects powered by cascaded Guided Image Filters.",
+      "requirements": "Windows x64 · After Effects",
+      "install": "Extract the ZIP and follow the included installation instructions.",
+      "status": "preview",
+      "autoDiscovered": true,
+      "readiness": {
+        "state": "unverified",
+        "releaseTag": null,
+        "reviewedAt": "2026-12-18",
+        "evidence": "EVFX MultiBand: automatically discovered distribution",
+        "note": "Newly discovered build; runtime readiness has not been verified."
+      },
+      "projectAliases": [],
+      "aliases": [],
+      "localProject": {
+        "identity": "22c2c98b-72bd-4234-94a2-38af1b88ac8c",
+        "base": "collection",
+        "project": "EVFX MultiBand",
+        "names": {
+          "readme": "MultiBand",
+          "folder": "Multi Band"
+        }
+      }
     }
   ],
   "retired": [

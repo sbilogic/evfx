@@ -275,5 +275,15 @@
     ],
     "build": 1,
     "aeVersion": 525825
+  },
+  "multi-band": {
+    "base": "collection",
+    "project": "EVFX MultiBand",
+    "version": "1.0.0",
+    "files": [
+      "EVFX MultiBand/build/dist/EVFX_MultiBand.aex"
+    ],
+    "build": 1,
+    "aeVersion": 525825
   }
 }
