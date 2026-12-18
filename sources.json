@@ -273,8 +273,8 @@
     "files": [
       "EVFX TemporalStack/build/dist/EVFX_TemporalStack.aex"
     ],
-    "build": 1,
-    "aeVersion": 525825
+    "build": 2,
+    "aeVersion": 525826
   },
   "multi-band": {
     "base": "collection",

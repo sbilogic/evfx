@@ -1035,27 +1035,37 @@
   },
   "temporal-stack": {
     "version": "1.0.0",
-    "build": 1,
-    "aeVersion": 525825,
+    "build": 2,
+    "aeVersion": 525826,
     "binary": {
       "name": "EVFX_TemporalStack.aex",
-      "sha256": "5c74f0cff79fa9990b4c1b27bae4d311e48594cfe2f8150671d02fc47da88477"
+      "sha256": "7150c37b65f91f7f084794e087e8e47d744de3bb18c75522b4496ba13e7b1c23"
     },
-    "publishedAt": "2026-12-18T15:33:35Z",
-    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/temporal-stack-v1.0.0-f544f73f1a",
-    "tag": "temporal-stack-v1.0.0-f544f73f1a",
+    "publishedAt": "2026-12-18T18:06:14Z",
+    "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/temporal-stack-v1.0.0-90da8fc69d",
+    "tag": "temporal-stack-v1.0.0-90da8fc69d",
     "prerelease": true,
     "downloads": [
       {
         "name": "EVFX-temporal-stack-1.0.0.zip",
-        "url": "https://github.com/sbilogic/evfx/releases/download/temporal-stack-v1.0.0-f544f73f1a/EVFX-temporal-stack-1.0.0.zip",
-        "bytes": 85728,
-        "sha256": "9e3d3174ca80024de1a5cb8427c3f9b4f09e0f14cde8616c9e473ea32596c475",
+        "url": "https://github.com/sbilogic/evfx/releases/download/temporal-stack-v1.0.0-90da8fc69d/EVFX-temporal-stack-1.0.0.zip",
+        "bytes": 85730,
+        "sha256": "029c37c5b6b3823ec8a01cdb8de44d7c9e0336b679e352ce0641f408f6886e5f",
         "primary": true,
-        "uploadedAt": "2026-12-18T15:33:33Z"
+        "uploadedAt": "2026-12-18T18:06:12Z"
       }
     ],
     "history": [
+      {
+        "version": "1.0.0",
+        "build": 2,
+        "tag": "temporal-stack-v1.0.0-90da8fc69d",
+        "releaseUrl": "https://github.com/sbilogic/evfx/releases/tag/temporal-stack-v1.0.0-90da8fc69d",
+        "publishedAt": "2026-12-18T18:06:12Z",
+        "uploaded": true,
+        "prerelease": true,
+        "notes": []
+      },
       {
         "version": "1.0.0",
         "build": 1,
